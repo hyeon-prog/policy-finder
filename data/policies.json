@@ -1,6 +1,6 @@
 {
   "verifiedAt": "2026-07-10",
-  "generatedAt": "2026-12-02T16:39:18.795Z",
+  "generatedAt": "2026-12-03T20:56:07.661Z",
   "source": "curated+youthcenter-portal",
   "items": [
     {
@@ -292,6 +292,31 @@
       "source": "curated"
     },
     {
+      "id": "yc-20261203005400214898",
+      "type": "local",
+      "open": true,
+      "source": "youthcenter",
+      "name": "청년층 자살시도자 치료비 지원",
+      "category": "금융",
+      "summary": "전국 응급의료기관에 자살시도로 내원한 자에게 지역 정신건강복지센터 사례관리 서비스 및 자살 시도로 인한 신체 손상치료비, 입원·외래 치료비 지원 * 지원금액 :…",
+      "target": "만 15~35세 — 청년층 자살시도자에게 자살위기 상담 서비스 제공 및 치료비 지원을 통해 건강한 일상 회복을 지원합니다.",
+      "deadline": "상시 신청 (상세 공고 확인)",
+      "applyMethod": "① 응급의료기관 내원 및 기초정신건강복지센터 사례관리서비스 동의(기초정신건강복지센터) * 순천성가롤로병원, 목포중앙병원(생명사랑위기대응센터 운…",
+      "link": "https://youth.jeonnam-gwangju.go.kr/www/50?mapngColumn=policy_id&policyId=1647&url=%2Fwww%2Fpolicy%2FgjYgPolicyView",
+      "eligibility": {
+        "minAge": 15,
+        "maxAge": 35,
+        "regions": [
+          "전남광주통합특별시"
+        ],
+        "maxIncomeRatio": null,
+        "employment": null,
+        "maritalStatus": null,
+        "requiresChildren": false,
+        "minHouseholdSize": null
+      }
+    },
+    {
       "id": "yc-20261126005400214897",
       "type": "local",
       "open": true,
@@ -401,13 +426,13 @@
       "name": "청년 주거급여 분리지급",
       "category": "주거",
       "summary": "청년이 거주하는 지역별 기준임대료를 상한으로 임차료 지원",
-      "target": "만 19~30세 — 해당 없음",
+      "target": "만 0~99999세 — 해당 없음",
       "deadline": "상시 신청 (상세 공고 확인)",
       "applyMethod": "해당 읍·면 방문신청 또는 온라인(복지로) 신청",
       "link": "www.bokjiro.go.kr",
       "eligibility": {
-        "minAge": 19,
-        "maxAge": 30,
+        "minAge": null,
+        "maxAge": null,
         "regions": [
           "충청남도"
         ],
@@ -1012,31 +1037,6 @@
       "eligibility": {
         "minAge": 18,
         "maxAge": 39,
-        "regions": [
-          "충청남도"
-        ],
-        "maxIncomeRatio": null,
-        "employment": null,
-        "maritalStatus": null,
-        "requiresChildren": false,
-        "minHouseholdSize": null
-      }
-    },
-    {
-      "id": "yc-20261111005400114813",
-      "type": "policy",
-      "open": true,
-      "source": "youthcenter",
-      "name": "2027 하계 세계대학경기대회 개최",
-      "category": "금융",
-      "summary": "충남도 배정 종목(테니스, 배구, 축구, 수구, 비치발리볼) 국제대회 추진 ❍ 국제스포츠대회 개최: 세계 대학생 선수들이 참여하는 국제종합스포츠대회 개최 및 운…",
-      "target": "만 18~25세 — 해당사항 없음",
-      "deadline": "2026-01-01 ~ 2026-12-31",
-      "applyMethod": "❍ 선수 참가: 국가별 대학 스포츠협회 및 종목별 참가 절차를 통해 신청 ❍ 자원봉사 및 운영 참여: 조직위원회 공식 모집공고를 통해 별도 신…",
-      "link": "https://www.chungcheong2027.com/home/main.do",
-      "eligibility": {
-        "minAge": 18,
-        "maxAge": 25,
         "regions": [
           "충청남도"
         ],
