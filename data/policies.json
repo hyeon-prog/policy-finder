@@ -1,6 +1,6 @@
 {
   "verifiedAt": "2026-07-10",
-  "generatedAt": "2026-12-08T07:01:01.184Z",
+  "generatedAt": "2026-12-12T10:54:29.837Z",
   "source": "curated+youthcenter-portal",
   "items": [
     {
@@ -669,31 +669,6 @@
       }
     },
     {
-      "id": "yc-20261113005400214850",
-      "type": "local",
-      "open": true,
-      "source": "youthcenter",
-      "name": "2026년 가족돌봄청년 보드게임 자조모임(보드마음터) 운영",
-      "category": "참여·권리",
-      "summary": "자조모임 총 4회기씩 진행, 보드게임 시설 2시간 이용, 교통비 실비 지원 등",
-      "target": "만 13~35세 — 가족돌봄의 책임을 홀로 감당하며 살아가는 청년들이 서로의 이야기를 나누고 공감할 수 있는 자조모임입니다. 보드게임을 매개로 자연스럽게 소통하며 또래 관계망을 형성하고, 정서적 지지와 휴식을 경험할 수 있도록 지원…",
-      "deadline": "2026-11-02 ~ 2026-12-11",
-      "applyMethod": "네이버폼 또는 청년ON 신청 > 신청자 초기상담(유선) > 대상자 선정 안내 > 자조모임 운영 > 만족도 조사",
-      "link": "https://youth.jeonnam-gwangju.go.kr/www/50?siteId=www&policyId=1582&url=%2Fwww%2Fpolicy%2FgjYgPolicyView",
-      "eligibility": {
-        "minAge": 13,
-        "maxAge": 35,
-        "regions": [
-          "전남광주통합특별시"
-        ],
-        "maxIncomeRatio": null,
-        "employment": null,
-        "maritalStatus": null,
-        "requiresChildren": false,
-        "minHouseholdSize": null
-      }
-    },
-    {
       "id": "yc-20261112005400214840",
       "type": "policy",
       "open": true,
@@ -1034,6 +1009,31 @@
       "deadline": "상시 신청 (상세 공고 확인)",
       "applyMethod": "입주기업 모집, 멤버십 모집, 창업지원 프로그램별 공고문 확인 후 신청",
       "link": "https://bukguplayground.or.kr/",
+      "eligibility": {
+        "minAge": 19,
+        "maxAge": 39,
+        "regions": [
+          "대구광역시"
+        ],
+        "maxIncomeRatio": null,
+        "employment": null,
+        "maritalStatus": null,
+        "requiresChildren": false,
+        "minHouseholdSize": null
+      }
+    },
+    {
+      "id": "yc-20261110005400214810",
+      "type": "local",
+      "open": true,
+      "source": "youthcenter",
+      "name": "2026 대구 북구 청년창업 특례보증 지원(이차보전금)",
+      "category": "창업",
+      "summary": "1. 사업기간 : 2026. 1. ~ 12. 2. 대 상 : 2023년~2025년 청년창업 특례보증 대출기업 - 업 체 수 : 2023년 57개사, 2025년…",
+      "target": "만 19~39세 — 1. 지원대상 : 북구에 사업장을 둔 제조업 및 지식서비스업을 영위 중인 청년창업기업 ☞ 청년창업기업 : 신청접수일 기준 대표자 만 19세 이상 만 39세 이하, 창업 5년 이내 ☞ 개인신용평점 반영 등 2. 신…",
+      "deadline": "상시 신청 (상세 공고 확인)",
+      "applyMethod": "- 대출기업이 이차보전금 신청할 필요 없음 - 대출은행이 구청으로 이차보전금 청구",
+      "link": "https://www.buk.daegu.kr/index.do?menu_id=00000198",
       "eligibility": {
         "minAge": 19,
         "maxAge": 39,
