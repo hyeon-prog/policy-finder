@@ -1,6 +1,6 @@
 {
   "verifiedAt": "2026-07-10",
-  "generatedAt": "2026-12-29T03:32:25.288Z",
+  "generatedAt": "2026-12-30T01:48:22.997Z",
   "source": "curated+youthcenter-portal",
   "items": [
     {
@@ -290,6 +290,133 @@
         "minHouseholdSize": null
       },
       "source": "curated"
+    },
+    {
+      "id": "yc-20261229005400215171",
+      "type": "local",
+      "open": true,
+      "source": "youthcenter",
+      "name": "광주형일자리 근로자 주거비 지원",
+      "category": "주거",
+      "summary": "- 광주글로벌모터스 근로자 중 일반직 매니저 이하, 기술직 기술수석 이하 근로자 (단, 책임매니저는 전년도 연말정산 결과 45백만원 이항일 경우 지원 가능) -…",
+      "target": "만 0~99999세 — GGM소속 근로자 해당",
+      "deadline": "상시 신청 (상세 공고 확인)",
+      "applyMethod": "근로자 신청 → GGM 신청서 취합 → 지원자격 검토 → 지원 결정 → 주거비 지급 소속기업을 통한 신청",
+      "link": "https://youth.jeonnam-gwangju.go.kr/",
+      "eligibility": {
+        "minAge": null,
+        "maxAge": null,
+        "regions": [
+          "전남광주통합특별시"
+        ],
+        "maxIncomeRatio": null,
+        "employment": [
+          "employed"
+        ],
+        "maritalStatus": null,
+        "requiresChildren": false,
+        "minHouseholdSize": null
+      }
+    },
+    {
+      "id": "yc-20261228005400215107",
+      "type": "local",
+      "open": true,
+      "source": "youthcenter",
+      "name": "문화콘텐츠 진로·직업 원스톱 지원사업",
+      "category": "금융",
+      "summary": "- AI 콘텐츠 제작 프로그램 활용 진로직업 탐색교육(529명) - (전북대) 디지털 인문학 융복합 콘텐츠 실습 프로그램 운영(3식) - (우석대) 공유협력대학…",
+      "target": "만 15~39세 — 전북 청소년·대학생 대상 콘텐츠 진로탐색 교육을 통해 지역 콘텐츠 인재를 양성하고 청년 정착 및 콘텐츠산업 활성화에 기여",
+      "deadline": "상시 신청 (상세 공고 확인)",
+      "applyMethod": "온라인/방문 신청 (상세 공고 확인)",
+      "link": "https://www.jcon.or.kr/",
+      "eligibility": {
+        "minAge": 15,
+        "maxAge": 39,
+        "regions": [
+          "전북특별자치도"
+        ],
+        "maxIncomeRatio": null,
+        "employment": null,
+        "maritalStatus": null,
+        "requiresChildren": false,
+        "minHouseholdSize": null
+      }
+    },
+    {
+      "id": "yc-20261228005400215106",
+      "type": "local",
+      "open": true,
+      "source": "youthcenter",
+      "name": "전북형 신기술 콘텐츠 융복합 아카데미 조성",
+      "category": "금융",
+      "summary": "- 신기술 콘텐츠 전문인력 양성교육 및 취업(교육 50명, 취업 15명) - 신기술 활용 지역현안해결 콘텐츠 개발 고도화 지원(2식) - (전북대) 전문가 멘토…",
+      "target": "만 19~39세 — 글로벌 경쟁력을 갖춘 신기술 콘텐츠 현장 실무형 교육을 통한 콘텐츠 전문인력 양성 및 도내 콘텐츠기업 양질의 인력 확보",
+      "deadline": "상시 신청 (상세 공고 확인)",
+      "applyMethod": "온라인/방문 신청 (상세 공고 확인)",
+      "link": "https://www.jcon.or.kr/",
+      "eligibility": {
+        "minAge": 19,
+        "maxAge": 39,
+        "regions": [
+          "전북특별자치도"
+        ],
+        "maxIncomeRatio": null,
+        "employment": null,
+        "maritalStatus": null,
+        "requiresChildren": false,
+        "minHouseholdSize": null
+      }
+    },
+    {
+      "id": "yc-20261228005400115102",
+      "type": "policy",
+      "open": true,
+      "source": "youthcenter",
+      "name": "지역성장 인재양성체계(앵커)",
+      "category": "교육",
+      "summary": "○ 지자체, 대학, 산업계, 지역혁신기관이 협력체계를 구축하고, 지역산업과 연계한 인재양성과 연구개발 추진 ○ 산업현장 실무인재 양성 및 대학 내 창업 활성화,…",
+      "target": "만 0~99999세 — 대학지원의 행정적, 재정적 권한을 지자체에 위임 및 이양하고 지역발전과 연계한 전략적 지원으로 지역과 대학의 동반성장을 추진하는 체계",
+      "deadline": "상시 신청 (상세 공고 확인)",
+      "applyMethod": "온라인/방문 신청 (상세 공고 확인)",
+      "link": "https://jbiu.or.kr/",
+      "eligibility": {
+        "minAge": null,
+        "maxAge": null,
+        "regions": [
+          "전국"
+        ],
+        "maxIncomeRatio": null,
+        "employment": null,
+        "maritalStatus": null,
+        "requiresChildren": false,
+        "minHouseholdSize": null
+      }
+    },
+    {
+      "id": "yc-20261228005400215101",
+      "type": "local",
+      "open": true,
+      "source": "youthcenter",
+      "name": "2027년 동계 청년 행정인턴 사업(구 대학생 행정인턴 사업) 모집 공고",
+      "category": "교육",
+      "summary": "가. 근무기간: 2027. 1. 18.(월) ~ 2. 12.(금) [4주간] 나. 근무장소: 익산시청 내 부서 및 관내 공공·유관기관 다. 모집인원: 100명…",
+      "target": "만 18~39세 — 관내 청년들에게 시정을 비롯한 공공기관 실무 경험 기회를 제공하여 다양한 직무를 체험하고 취업경쟁력 강화",
+      "deadline": "2026-12-29 ~ 2027-01-06",
+      "applyMethod": "○ 신청접수 가. 신청기간: 2026. 12. 29.(화) ~ 2027. 1. 6.(수) 18:00 / 토, 일, 공휴일 제외 나. 신청자격:…",
+      "link": "https://www.iksan.go.kr/board/post/view.do?boardUid=ff80808199dd1d7d0199e15235920a20&menuUid=ff80808198eafcbd019902aad8302bfa&postUid=4028a611a27f09a801a2ba80f1d823e3",
+      "eligibility": {
+        "minAge": 18,
+        "maxAge": 39,
+        "regions": [
+          "전북특별자치도"
+        ],
+        "maxIncomeRatio": null,
+        "employment": null,
+        "maritalStatus": null,
+        "requiresChildren": false,
+        "minHouseholdSize": null
+      }
     },
     {
       "id": "yc-20261228005400215100",
@@ -752,42 +879,17 @@
       }
     },
     {
-      "id": "yc-20261224005400215051",
-      "type": "policy",
-      "open": true,
-      "source": "youthcenter",
-      "name": "(채용연계) 글로컬테크아카데미 2기 모집",
-      "category": "취업",
-      "summary": "■ 대상: 경남지역 청년 구직자(만 34세 이하) 및 경남지역 대학(경상국립대·전문대학) 졸업예정자·졸업생 ■ 전공: 전공 무관(인문·사회계열 등 비전공자 적극…",
-      "target": "만 19~34세 — (채용연계) 글로컬테크아카데미 2기 모집",
-      "deadline": "2026-12-10 ~ 2026-12-29",
-      "applyMethod": "온라인/방문 신청 (상세 공고 확인)",
-      "link": "https://glocal-tech-academy-2.workspace-594982.chatgpt.site/",
-      "eligibility": {
-        "minAge": 19,
-        "maxAge": 34,
-        "regions": [
-          "경상남도"
-        ],
-        "maxIncomeRatio": null,
-        "employment": null,
-        "maritalStatus": null,
-        "requiresChildren": false,
-        "minHouseholdSize": null
-      }
-    },
-    {
-      "id": "yc-20261224005400215013",
+      "id": "yc-20261224005400215049",
       "type": "local",
       "open": true,
       "source": "youthcenter",
-      "name": "지역기반형 음악창작소 운영 지원",
-      "category": "금융",
-      "summary": "도내 음악가(뮤지션), 음악산업 관계자 등 대중음악산업 창작, 제작, 공연 지원(음반 제작 등), 교육프로그램 운영, 녹음실·장비 대여",
-      "target": "만 19~39세 — 지역기반형 음악창작소 운영 지원",
+      "name": "대학생 농촌인력지원",
+      "category": "참여·권리",
+      "summary": "대학생 체험형 농촌일손돕기 및 재능기부활동(벽화그리기, 이미용 봉사활동 등)",
+      "target": "만 19~39세 — 대학생 농촌인력지원",
       "deadline": "2026-01-01 ~ 2026-12-31",
       "applyMethod": "온라인/방문 신청 (상세 공고 확인)",
-      "link": "https://youth.gyeongnam.go.kr/youth/youthPolicySearchPageNew.es?page_no=1&mid=a10101020000&count_list=9&policy_subject_office=0&policy_title=%EC%A7%80%EC%97%AD%EA%B8%B0%EB%B0%98%ED%98%95+%EC%9D%8C%EC%95%85%EC%B0%BD%EC%9E%91%EC%86%8C+%EC%9A%B4%EC%98%81+%EC%A7%80%EC%9B%90",
+      "link": "https://youth.gyeongnam.go.kr/youth/youthPolicySearchPageNew.es?page_no=1&mid=a10101020000&count_list=9&policy_subject_office=0",
       "eligibility": {
         "minAge": 19,
         "maxAge": 39,
@@ -802,17 +904,42 @@
       }
     },
     {
-      "id": "yc-20261224005400215012",
+      "id": "yc-20261224005400215048",
       "type": "local",
       "open": true,
       "source": "youthcenter",
-      "name": "아시아 이스프츠 대회 개최 지원",
-      "category": "금융",
-      "summary": "아시아 이스포츠 대회(진주시) 개최 지원 - 사전 붐업ㆍ문화교류 행사, 부대행사 등 지원",
-      "target": "만 19~39세 — 아시아 이스프츠 대회 개최 지원",
+      "name": "청년농업인 커뮤니티 활성화 지원",
+      "category": "참여·권리",
+      "summary": "도내 18세 ~ 49세 청년농업인 사무실(커뮤니티공간) 임대료, 공공요금, 강사료, 간담회비, 컨설팅경비, 회의비, 홍보비 등 지원",
+      "target": "만 18~49세 — 청년농업인 커뮤니티 활성화 지원",
       "deadline": "2026-01-01 ~ 2026-12-31",
       "applyMethod": "온라인/방문 신청 (상세 공고 확인)",
-      "link": "https://youth.gyeongnam.go.kr/youth/youthPolicySearchPageNew.es?page_no=1&mid=a10101020000&count_list=9&policy_subject_office=0&policy_title=%EC%95%84%EC%8B%9C%EC%95%84+%EC%9D%B4%EC%8A%A4%ED%94%84%EC%B8%A0+%EB%8C%80%ED%9A%8C+%EA%B0%9C%EC%B5%9C+%EC%A7%80%EC%9B%90",
+      "link": "https://youth.gyeongnam.go.kr/youth/youthPolicySearchPageNew.es?page_no=1&mid=a10101020000&count_list=9&policy_subject_office=0",
+      "eligibility": {
+        "minAge": 18,
+        "maxAge": 49,
+        "regions": [
+          "경상남도"
+        ],
+        "maxIncomeRatio": null,
+        "employment": null,
+        "maritalStatus": null,
+        "requiresChildren": false,
+        "minHouseholdSize": null
+      }
+    },
+    {
+      "id": "yc-20261224005400215047",
+      "type": "local",
+      "open": true,
+      "source": "youthcenter",
+      "name": "청년어업인 커뮤니티 활성화 지원",
+      "category": "참여·권리",
+      "summary": "○ 청년어업인 커뮤니티 공간 운영 및 활동 지원 - 청년어업인 커뮤니티 공간 조성(임차료 지원, 보증금 제외) - 운영 및 관리비용(공공요금), 소모성물품 구입…",
+      "target": "만 19~39세 — 청년어업인 커뮤니티 활성화 지원",
+      "deadline": "2026-01-01 ~ 2026-12-31",
+      "applyMethod": "온라인/방문 신청 (상세 공고 확인)",
+      "link": "https://youth.gyeongnam.go.kr/youth/youthPolicySearchPageNew.es?page_no=1&mid=a10101020000&count_list=9&policy_subject_office=0",
       "eligibility": {
         "minAge": 19,
         "maxAge": 39,
@@ -827,17 +954,17 @@
       }
     },
     {
-      "id": "yc-20261224005400215011",
+      "id": "yc-20261224005400215046",
       "type": "local",
       "open": true,
       "source": "youthcenter",
-      "name": "함안군북농공단지 환경조성사업",
-      "category": "금융",
-      "summary": "청년친화형 복합문화 및 혁신지원 기능이 융합된 농공단지 조성",
-      "target": "만 19~39세 — 함안군북농공단지 환경조성사업",
+      "name": "도민과 함께하는 청년 어울림 한마당 축제",
+      "category": "참여·권리",
+      "summary": "청년과 기성세대가 함께하는 세대공감 문화 축제 개최 - 교류와 화합 증진 프로그램, 청년 토닥토닥 힐링프로그램, 스포츠경기(미니올림픽 등)",
+      "target": "만 19~39세 — 도민과 함께하는 청년 어울림 한마당 축제",
       "deadline": "2026-01-01 ~ 2026-12-31",
       "applyMethod": "온라인/방문 신청 (상세 공고 확인)",
-      "link": "https://youth.gyeongnam.go.kr/youth/youthPolicySearchPageNew.es?page_no=1&mid=a10101020000&count_list=9&policy_subject_office=0&policy_title=%ED%95%A8%EC%95%88%EA%B5%B0%EB%B6%81%EB%86%8D%EA%B3%B5%EB%8B%A8%EC%A7%80+%ED%99%98%EA%B2%BD%EC%A1%B0%EC%84%B1%EC%82%AC%EC%97%85",
+      "link": "https://youth.gyeongnam.go.kr/youth/youthPolicySearchPageNew.es?page_no=1&mid=a10101020000&count_list=9&policy_subject_office=0",
       "eligibility": {
         "minAge": 19,
         "maxAge": 39,
@@ -852,17 +979,17 @@
       }
     },
     {
-      "id": "yc-20261224005400215010",
+      "id": "yc-20261224005400215045",
       "type": "local",
       "open": true,
       "source": "youthcenter",
-      "name": "함안파수농공단지 청년문화센터 건립사업",
-      "category": "금융",
-      "summary": "청년친화형 복합문화 및 혁신지원 기능이 융합된 청년문화센터 조성",
-      "target": "만 19~39세 — 함안파수농공단지 청년문화센터 건립사업",
+      "name": "경남 꿈 아카데미",
+      "category": "참여·권리",
+      "summary": "○ 찾아가는 토크 콘서트 : 꿈을 이뤄가는 청년들의 토크콘서트 및 공연 개최 ○ 청소년 꿈 캠프 : 경남주력산업 기업 및 기관 탐방 ○ 성공스토리 발굴 및 홍보…",
+      "target": "만 19~39세 — 경남 꿈 아카데미",
       "deadline": "2026-01-01 ~ 2026-12-31",
       "applyMethod": "온라인/방문 신청 (상세 공고 확인)",
-      "link": "https://youth.gyeongnam.go.kr/youth/youthPolicySearchPageNew.es?page_no=1&mid=a10101020000&count_list=9&policy_subject_office=0&policy_title=%ED%95%A8%EC%95%88%ED%8C%8C%EC%88%98%EB%86%8D%EA%B3%B5%EB%8B%A8%EC%A7%80+%EC%B2%AD%EB%85%84%EB%AC%B8%ED%99%94%EC%84%BC%ED%84%B0+%EA%B1%B4%EB%A6%BD%EC%82%AC%EC%97%85",
+      "link": "https://youth.gyeongnam.go.kr/youth/youthPolicySearchPageNew.es?page_no=1&mid=a10101020000&count_list=9&policy_subject_office=0",
       "eligibility": {
         "minAge": 19,
         "maxAge": 39,
@@ -877,17 +1004,17 @@
       }
     },
     {
-      "id": "yc-20261224005400215009",
+      "id": "yc-20261224005400215044",
       "type": "local",
       "open": true,
       "source": "youthcenter",
-      "name": "함안산인농공단지 청년문화센터 건립사업",
-      "category": "금융",
-      "summary": "청년친화형 복합문화 및 혁신지원 기능이 융합된 청년문화센터 조성",
-      "target": "만 19~39세 — 함안산인농공단지 청년문화센터 건립사업",
+      "name": "경남형 청년마을 조성",
+      "category": "참여·권리",
+      "summary": "대표자가 청년이고 사업 참여 구성원 중 청년 비율 50% 이상인 도내 청년단체·기업(구성원 5인 이상) - (초기사업비 지원) 지역 탐색 활동, 거점공간 발굴,…",
+      "target": "만 19~39세 — 경남형 청년마을 조성",
       "deadline": "2026-01-01 ~ 2026-12-31",
       "applyMethod": "온라인/방문 신청 (상세 공고 확인)",
-      "link": "https://youth.gyeongnam.go.kr/youth/youthPolicySearchPageNew.es?page_no=1&mid=a10101020000&count_list=9&policy_subject_office=0&policy_title=%ED%95%A8%EC%95%88%EC%82%B0%EC%9D%B8%EB%86%8D%EA%B3%B5%EB%8B%A8%EC%A7%80+%EC%B2%AD%EB%85%84%EB%AC%B8%ED%99%94%EC%84%BC%ED%84%B0+%EA%B1%B4%EB%A6%BD%EC%82%AC%EC%97%85",
+      "link": "https://youth.gyeongnam.go.kr/youth/youthPolicySearchPageNew.es?page_no=1&mid=a10101020000&count_list=9&policy_subject_office=0",
       "eligibility": {
         "minAge": 19,
         "maxAge": 39,
@@ -902,142 +1029,17 @@
       }
     },
     {
-      "id": "yc-20261224005400215008",
+      "id": "yc-20261224005400215043",
       "type": "local",
       "open": true,
       "source": "youthcenter",
-      "name": "청년 문화예술패스",
-      "category": "금융",
-      "summary": "19~20세 청년 예매처(인터파크, 예스24, 메가박스, CGV, 티멧링크, 멜론티켓 등)에서 문화예술패스 신청·발급 후 공연·전시·영화 티켓 구입 시 포인트로…",
-      "target": "만 19~20세 — 청년 문화예술패스",
+      "name": "청년어업인 육성 및 지원",
+      "category": "참여·권리",
+      "summary": "○ 청년어업인 소통 창구 및 참여 거버넌스 구축, 어촌 혁신 리더 육성, 신규정책 개발 등 - 청년어업인 회의 개최 : 정기회의(연 1회), 수시회의(분기별 1…",
+      "target": "만 19~39세 — 청년어업인 육성 및 지원",
       "deadline": "2026-01-01 ~ 2026-12-31",
       "applyMethod": "온라인/방문 신청 (상세 공고 확인)",
-      "link": "https://youth.gyeongnam.go.kr/youth/youthPolicySearchPageNew.es?page_no=1&mid=a10101020000&count_list=9&policy_subject_office=0&policy_title=%EC%B2%AD%EB%85%84+%EB%AC%B8%ED%99%94%EC%98%88%EC%88%A0%ED%8C%A8%EC%8A%A4",
-      "eligibility": {
-        "minAge": 19,
-        "maxAge": 20,
-        "regions": [
-          "경상남도"
-        ],
-        "maxIncomeRatio": null,
-        "employment": null,
-        "maritalStatus": null,
-        "requiresChildren": false,
-        "minHouseholdSize": null
-      }
-    },
-    {
-      "id": "yc-20261224005400215007",
-      "type": "local",
-      "open": true,
-      "source": "youthcenter",
-      "name": "일상돌봄 서비스 사업",
-      "category": "금융",
-      "summary": "도내 돌봄필요 청년ㆍ청소년(13~39세), 가족돌봄청년(39세 이하) ○ 돌봄서비스 제공(기본서비스, 특화서비스) - (기본서비스) 재가 돌봄, 가사 등 보편적…",
-      "target": "만 19~39세 — 일상돌봄 서비스 사업",
-      "deadline": "2026-01-01 ~ 2026-12-31",
-      "applyMethod": "온라인/방문 신청 (상세 공고 확인)",
-      "link": "https://youth.gyeongnam.go.kr/youth/youthPolicySearchPageNew.es?page_no=1&mid=a10101020000&count_list=9&policy_subject_office=0&policy_title=%EC%9D%BC%EC%83%81%EB%8F%8C%EB%B4%84+%EC%84%9C%EB%B9%84%EC%8A%A4+%EC%82%AC%EC%97%85",
-      "eligibility": {
-        "minAge": 19,
-        "maxAge": 39,
-        "regions": [
-          "경상남도"
-        ],
-        "maxIncomeRatio": null,
-        "employment": null,
-        "maritalStatus": null,
-        "requiresChildren": false,
-        "minHouseholdSize": null
-      }
-    },
-    {
-      "id": "yc-20261224005400215006",
-      "type": "local",
-      "open": true,
-      "source": "youthcenter",
-      "name": "천원의 아침밥 지원",
-      "category": "금융",
-      "summary": "농림축산식품부 선정 대학교(대학생) 대학생에게 아침식사 메뉴(쌀 및 쌀 가공식품 활용)를 1식당 천원에 제공",
-      "target": "만 19~39세 — 천원의 아침밥 지원",
-      "deadline": "2026-01-01 ~ 2026-12-31",
-      "applyMethod": "온라인/방문 신청 (상세 공고 확인)",
-      "link": "https://youth.gyeongnam.go.kr/youth/youthPolicySearchPageNew.es?page_no=1&mid=a10101020000&count_list=9&policy_subject_office=0&policy_title=%EC%B2%9C%EC%9B%90%EC%9D%98+%EC%95%84%EC%B9%A8%EB%B0%A5+%EC%A7%80%EC%9B%90",
-      "eligibility": {
-        "minAge": 19,
-        "maxAge": 39,
-        "regions": [
-          "경상남도"
-        ],
-        "maxIncomeRatio": null,
-        "employment": null,
-        "maritalStatus": null,
-        "requiresChildren": false,
-        "minHouseholdSize": null
-      }
-    },
-    {
-      "id": "yc-20261224005400215005",
-      "type": "local",
-      "open": true,
-      "source": "youthcenter",
-      "name": "지역사회서비스 청년사업단 운영",
-      "category": "금융",
-      "summary": "만19세~34세(청년마음건강, 청년신체건강), 초등학생을 둔 보호자(초등돌봄서비스) 청년에게 신체·정신건강 개선 및 초등돌봄서비스를 위한 사회서비스 개발·제공",
-      "target": "만 19~39세 — 지역사회서비스 청년사업단 운영",
-      "deadline": "2026-01-01 ~ 2026-12-31",
-      "applyMethod": "온라인/방문 신청 (상세 공고 확인)",
-      "link": "https://youth.gyeongnam.go.kr/youth/youthPolicySearchPageNew.es?page_no=1&mid=a10101020000&count_list=9&policy_subject_office=0&policy_title=%EC%A7%80%EC%97%AD%EC%82%AC%ED%9A%8C%EC%84%9C%EB%B9%84%EC%8A%A4+%EC%B2%AD%EB%85%84%EC%82%AC%EC%97%85%EB%8B%A8+%EC%9A%B4%EC%98%81",
-      "eligibility": {
-        "minAge": 19,
-        "maxAge": 39,
-        "regions": [
-          "경상남도"
-        ],
-        "maxIncomeRatio": null,
-        "employment": null,
-        "maritalStatus": null,
-        "requiresChildren": false,
-        "minHouseholdSize": null
-      }
-    },
-    {
-      "id": "yc-20261224005400215004",
-      "type": "local",
-      "open": true,
-      "source": "youthcenter",
-      "name": "청년 마음건강센터 운영",
-      "category": "금융",
-      "summary": "청년마음단디센터 방문 또는 온라인 활용(http://minddandi.or.kr) ○ 정신건강 상담 및 검사 ○ 마음건강치료비 지원 : 외래치료비, 입원치료비(…",
-      "target": "만 19~39세 — 청년 마음건강센터 운영",
-      "deadline": "2026-01-01 ~ 2026-12-31",
-      "applyMethod": "온라인/방문 신청 (상세 공고 확인)",
-      "link": "https://youth.gyeongnam.go.kr/youth/youthPolicySearchPageNew.es?page_no=1&mid=a10101020000&count_list=9&policy_subject_office=0&policy_title=%EC%B2%AD%EB%85%84+%EB%A7%88%EC%9D%8C%EA%B1%B4%EA%B0%95%EC%84%BC%ED%84%B0+%EC%9A%B4%EC%98%81",
-      "eligibility": {
-        "minAge": 19,
-        "maxAge": 39,
-        "regions": [
-          "경상남도"
-        ],
-        "maxIncomeRatio": null,
-        "employment": null,
-        "maritalStatus": null,
-        "requiresChildren": false,
-        "minHouseholdSize": null
-      }
-    },
-    {
-      "id": "yc-20261224005400215003",
-      "type": "local",
-      "open": true,
-      "source": "youthcenter",
-      "name": "자립준비청년 자립지원 사업비",
-      "category": "금융",
-      "summary": "아동복지시설, 가정위탁 보호종료 5년 이내 자립준비청년 경상남도 자립지원전담기관(055-265-7942) 신청 ○ 맞춤형 자립지원 통합서비스 제공 ○ 상담 결과…",
-      "target": "만 19~39세 — 자립준비청년 자립지원 사업비",
-      "deadline": "2026-01-01 ~ 2026-12-31",
-      "applyMethod": "온라인/방문 신청 (상세 공고 확인)",
-      "link": "https://youth.gyeongnam.go.kr/youth/youthPolicySearchPageNew.es?page_no=1&mid=a10101020000&count_list=9&policy_subject_office=0&policy_title=%EC%9E%90%EB%A6%BD%EC%A4%80%EB%B9%84%EC%B2%AD%EB%85%84+%EC%9E%90%EB%A6%BD%EC%A7%80%EC%9B%90+%EC%82%AC%EC%97%85%EB%B9%84",
+      "link": "https://youth.gyeongnam.go.kr/youth/youthPolicySearchPageNew.es?page_no=1&mid=a10101020000&count_list=9&policy_subject_office=0",
       "eligibility": {
         "minAge": 19,
         "maxAge": 39,
