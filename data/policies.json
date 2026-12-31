@@ -1,6 +1,6 @@
 {
   "verifiedAt": "2026-07-10",
-  "generatedAt": "2026-12-30T01:48:22.997Z",
+  "generatedAt": "2026-12-31T01:33:04.433Z",
   "source": "curated+youthcenter-portal",
   "items": [
     {
@@ -313,6 +313,56 @@
         "employment": [
           "employed"
         ],
+        "maritalStatus": null,
+        "requiresChildren": false,
+        "minHouseholdSize": null
+      }
+    },
+    {
+      "id": "yc-20261228005400115111",
+      "type": "local",
+      "open": true,
+      "source": "youthcenter",
+      "name": "전북 레드콘 음악창작소 운영",
+      "category": "금융",
+      "summary": "- (창작지원) 지역 음악창작자 발굴 및 육성 프로그램 운영 - (문화향유) 음악공연 및 음악 창작 교육 프로그램 운영 - (시설운영) 음악창작소 시설대관 및…",
+      "target": "만 0~99999세 — 지역 뮤지션을 위한 거점 인프라로서, 창작지원부터 창작물 활성화까지 전주기 지원을 통해 지속 가능한 음악창작 생태계 조성 및 견인",
+      "deadline": "상시 신청 (상세 공고 확인)",
+      "applyMethod": "온라인/방문 신청 (상세 공고 확인)",
+      "link": "https://www.jcon.or.kr/",
+      "eligibility": {
+        "minAge": null,
+        "maxAge": null,
+        "regions": [
+          "전북특별자치도"
+        ],
+        "maxIncomeRatio": null,
+        "employment": null,
+        "maritalStatus": null,
+        "requiresChildren": false,
+        "minHouseholdSize": null
+      }
+    },
+    {
+      "id": "yc-20261228005400115110",
+      "type": "local",
+      "open": true,
+      "source": "youthcenter",
+      "name": "전북 콘텐츠코리아랩 운영",
+      "category": "금융",
+      "summary": "콘텐츠 제작 및 인프라(시설, 장비) 지원, 원스톱 프로그램 운영(교육, 멘토링 등), 콘텐츠 창업 확대 및 발굴",
+      "target": "만 0~99999세 — 상상력과 아이디어가 창작으로, 창작이 창업으로 이어질 수 있는 지속 가능한 지역 콘텐츠 창작·창업 지원",
+      "deadline": "상시 신청 (상세 공고 확인)",
+      "applyMethod": "온라인/방문 신청 (상세 공고 확인)",
+      "link": "https://www.jcon.or.kr/",
+      "eligibility": {
+        "minAge": null,
+        "maxAge": null,
+        "regions": [
+          "전북특별자치도"
+        ],
+        "maxIncomeRatio": null,
+        "employment": null,
         "maritalStatus": null,
         "requiresChildren": false,
         "minHouseholdSize": null
@@ -987,56 +1037,6 @@
       "category": "참여·권리",
       "summary": "○ 찾아가는 토크 콘서트 : 꿈을 이뤄가는 청년들의 토크콘서트 및 공연 개최 ○ 청소년 꿈 캠프 : 경남주력산업 기업 및 기관 탐방 ○ 성공스토리 발굴 및 홍보…",
       "target": "만 19~39세 — 경남 꿈 아카데미",
-      "deadline": "2026-01-01 ~ 2026-12-31",
-      "applyMethod": "온라인/방문 신청 (상세 공고 확인)",
-      "link": "https://youth.gyeongnam.go.kr/youth/youthPolicySearchPageNew.es?page_no=1&mid=a10101020000&count_list=9&policy_subject_office=0",
-      "eligibility": {
-        "minAge": 19,
-        "maxAge": 39,
-        "regions": [
-          "경상남도"
-        ],
-        "maxIncomeRatio": null,
-        "employment": null,
-        "maritalStatus": null,
-        "requiresChildren": false,
-        "minHouseholdSize": null
-      }
-    },
-    {
-      "id": "yc-20261224005400215044",
-      "type": "local",
-      "open": true,
-      "source": "youthcenter",
-      "name": "경남형 청년마을 조성",
-      "category": "참여·권리",
-      "summary": "대표자가 청년이고 사업 참여 구성원 중 청년 비율 50% 이상인 도내 청년단체·기업(구성원 5인 이상) - (초기사업비 지원) 지역 탐색 활동, 거점공간 발굴,…",
-      "target": "만 19~39세 — 경남형 청년마을 조성",
-      "deadline": "2026-01-01 ~ 2026-12-31",
-      "applyMethod": "온라인/방문 신청 (상세 공고 확인)",
-      "link": "https://youth.gyeongnam.go.kr/youth/youthPolicySearchPageNew.es?page_no=1&mid=a10101020000&count_list=9&policy_subject_office=0",
-      "eligibility": {
-        "minAge": 19,
-        "maxAge": 39,
-        "regions": [
-          "경상남도"
-        ],
-        "maxIncomeRatio": null,
-        "employment": null,
-        "maritalStatus": null,
-        "requiresChildren": false,
-        "minHouseholdSize": null
-      }
-    },
-    {
-      "id": "yc-20261224005400215043",
-      "type": "local",
-      "open": true,
-      "source": "youthcenter",
-      "name": "청년어업인 육성 및 지원",
-      "category": "참여·권리",
-      "summary": "○ 청년어업인 소통 창구 및 참여 거버넌스 구축, 어촌 혁신 리더 육성, 신규정책 개발 등 - 청년어업인 회의 개최 : 정기회의(연 1회), 수시회의(분기별 1…",
-      "target": "만 19~39세 — 청년어업인 육성 및 지원",
       "deadline": "2026-01-01 ~ 2026-12-31",
       "applyMethod": "온라인/방문 신청 (상세 공고 확인)",
       "link": "https://youth.gyeongnam.go.kr/youth/youthPolicySearchPageNew.es?page_no=1&mid=a10101020000&count_list=9&policy_subject_office=0",
